@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+/* 全局暗色底：跟原站一样的深蓝黑，不用改 Tailwind 配置就能用 */
+@theme {
+  --color-ink-950: #0b1220;
+  --color-ink-900: #111827;
+  --color-ink-800: #172033;
+  --color-ink-700: #1f2937;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0b1220;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 表单控件统一样式：写一次，各页面用 className="field" 复用 */
+.field {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #0b1220;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  color: #e5e7eb;
+  outline: none;
+}
+.field:focus {
+  border-color: rgba(249, 115, 22, 0.6);
+}
+
+/* 细一点的自定义滚动条，手机上自动隐藏 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #273449;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
